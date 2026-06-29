@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "skills": {
+    "paths": [
+      "~/.agents/skills/threejs-r3f-shader-uiux",
+      "~/.agents/skills/motion-graphics",
+      "~/.agents/skills/ui-ux-pro-max"
+    ]
+  }
+}
